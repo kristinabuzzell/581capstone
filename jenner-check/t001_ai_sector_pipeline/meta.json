@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ai_sector_pipeline",
+  "source_file": "AICapstoneFinalUpdated.sas",
+  "source_blob_sha": "4e3ab87e6dc6f4a7ee6ebada51208c29e3d4652e",
+  "source_commit": "1f3814ca936e23c846fb2344fca063cf16e2043b",
+  "notes": "Import/clean/merge/AI-intensity pipeline shared by both scripts: LinkedIn AI/ML postings + BLS OEWS national-industry data joined to NAICS sectors via a sector-name mapping, then centered for regression. External CSV/xlsx PROC IMPORTs (hardcoded /home/u63898962/... paths) replaced with inline DATALINES matching the real column shapes (LinkedIn job postings, sector-to-NAICS mapping, BLS raw TOT_EMP/A_MEDIAN with embedded commas). Original NAICS_TITLE informat used the '&' modifier assuming embedded blanks would not exist in a single value; the mock data avoids that with underscore-joined titles so the informat reads correctly. All PROC SQL joins, the index()-based sector match, and PROC MEANS centering run unmodified."
+}

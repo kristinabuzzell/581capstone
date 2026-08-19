@@ -1,0 +1,30 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA naics_centered
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote naics_centered (16 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS OUTPUT: DIAGNOSTICS -> mm_diag
+NOTE: PROC ROBUSTREG data=naics_centered
+
+NOTE: PROC ROBUSTREG completed.
+NOTE: ODS OUTPUT: All output destinations closed.
+NOTE: PROC CONTENTS data=mm_diag
+
+NOTE: PROC CONTENTS completed: 16 observations, 6 variables
+NOTE: DATA mm_diag_scaled
+
+
+NOTE: Read 16 rows from mm_diag.
+NOTE: Wrote mm_diag_scaled (16 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=mm_diag_scaled
+
+NOTE: PROC PRINT completed: 16 observations printed, 7 variables
+

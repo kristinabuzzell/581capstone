@@ -1,0 +1,145 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA linkedin_raw
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote linkedin_raw (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA linkedin_clean
+
+
+NOTE: Read 10 rows from linkedin_raw.
+NOTE: Wrote linkedin_clean (10 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sector_map_raw
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote sector_map_raw (4 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sector_map
+
+
+NOTE: Read 4 rows from sector_map_raw.
+NOTE: Wrote sector_map (4 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw_bls_mock
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote raw_bls_mock (6 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw_bls2022
+
+
+NOTE: Read 2 rows from raw_bls_mock.
+NOTE: Wrote raw_bls2022 (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bls2022
+
+
+NOTE: Read 2 rows from raw_bls2022.
+NOTE: Wrote bls2022 (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw_bls2023
+
+
+NOTE: Read 2 rows from raw_bls_mock.
+NOTE: Wrote raw_bls2023 (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bls2023
+
+
+NOTE: Read 2 rows from raw_bls2023.
+NOTE: Wrote bls2023 (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw_bls2024
+
+
+NOTE: Read 2 rows from raw_bls_mock.
+NOTE: Wrote raw_bls2024 (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bls2024
+
+
+NOTE: Read 2 rows from raw_bls2024.
+NOTE: Wrote bls2024 (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bls_all
+
+
+NOTE: Read 2 rows from bls2022.
+NOTE: Read 2 rows from bls2023.
+NOTE: Read 2 rows from bls2024.
+NOTE: Wrote bls_all (6 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bls_totals
+
+
+NOTE: Read 6 rows from bls_all.
+NOTE: Wrote bls_totals (6 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table ai_by_sector created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table ai_by_naics created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table bls_naics_merged created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table naics_analysis created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table naics_analysis2 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset _means_ has 1 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA naics_centered
+
+
+NOTE: Read 4 rows from naics_analysis2.
+NOTE: Wrote naics_centered (4 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=naics_centered
+
+NOTE: PROC PRINT completed: 4 observations printed, 8 variables
+

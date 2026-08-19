@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T06:34:05Z",
+  "_captured_run_id": "r_46d43fb2e4b0489ba3d4bf715c5e6ff1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table ai_by_naics created.",
+    "NOTE: Table bls_naics_merged created.",
+    "NOTE: Table naics_analysis2 created.",
+    "NOTE: Wrote naics_centered (4 rows, 8 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

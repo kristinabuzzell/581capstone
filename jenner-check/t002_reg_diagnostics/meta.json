@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_reg_diagnostics",
+  "source_file": "AI_Capstone_Final.sas",
+  "source_blob_sha": "60c8ae91aff5f4f94598d6504a9aebe6beff11a2",
+  "source_commit": "1f3814ca936e23c846fb2344fca063cf16e2043b",
+  "notes": "Regression-diagnostics stage: the two PROC REG models (base centered model, then with employment/wage interaction terms, both with VIF/COLLIN) plus the PROC UNIVARIATE normality check on residuals, taken verbatim from AI_Capstone_Final.sas. naics_centered (the output of the SQL/means pipeline covered by t001) is supplied directly as a small inline dataset with the same 8 columns the regression step reads, across 8 NAICS sectors so the model is not saturated."
+}
