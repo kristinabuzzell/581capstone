@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T06:34:05Z",
+  "_captured_run_id": "r_23810ef93921474b8b2dcb2b4cb6df37",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote naics_centered (8 rows, 8 columns).",
+    "NOTE: PROC REG data=naics_centered",
+    "NOTE: PROC REG ODS Graphics generated.",
+    "NOTE: Output dataset reg_out written.",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

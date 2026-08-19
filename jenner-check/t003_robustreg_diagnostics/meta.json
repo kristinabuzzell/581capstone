@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_robustreg_diagnostics",
+  "source_file": "AICapstoneFinalUpdated.sas",
+  "source_blob_sha": "4e3ab87e6dc6f4a7ee6ebada51208c29e3d4652e",
+  "source_commit": "1f3814ca936e23c846fb2344fca063cf16e2043b",
+  "notes": "PROC ROBUSTREG (method=mm) diagnostics/leverage stage, taken verbatim from AICapstoneFinalUpdated.sas: the ODS OUTPUT Diagnostics= capture, PROC CONTENTS on the captured dataset, and the leverage-scaling DATA step. naics_centered supplied directly as a 16-row inline dataset spanning 8 NAICS sectors x 2 years (the original's 4-row single-year-pair sample saturates the 5-predictor MM model into degenerate Chi-Square/Scale-Estimate values, which is a sample-size artifact of the source script rather than anything Jenner-specific, so the mock sample was widened to keep the diagnostics numerically sane while leaving the model and PROC options unchanged). Note: Leverage_Scaled = Leverage / max(Leverage) evaluates to 1 for every observation because DATA-step max() is row-wise over its arguments, not a cross-observation aggregate -- that is the original script's own logic as written, reproduced unmodified, not a Jenner defect (confirmed against documented SAS DATA step function semantics)."
+}

@@ -1,0 +1,159 @@
+                             Base centered regression: Job_Loss on AI (centered) & controls
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: Job_Loss_Pct                                            
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3         0.00107      0.00036      1.18    0.4235
+Error                   4         0.00121      0.00030                    
+Corrected Total         7         0.00229                                 
+
+Root MSE           0.01743    R-Square            0.4686
+Dependent Mean       0.01245    Adj R-Sq            0.0701
+Coeff Var        139.96929
+
+                                      Parameter Estimates                                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|  Tolerance  Variance Inflation
+---------  --------  --------  --------------  --------  --------  ---------  ------------------
+Intercept         1   0.00117         0.00876      0.13    0.9001          .                   .
+cAI1000           1   0.00111         0.00060      1.86    0.1363    0.88614             1.12849
+cEmp              1   0.00000         0.00000      0.78    0.4798    0.74352             1.34495
+cWage             1  -0.00000         0.00000     -0.45    0.6758    0.82800             1.20773
+
+                          Collinearity Diagnostics                           
+
+  Number  Eigenvalue  Condition Index    Prop 1    Prop 2    Prop 3    Prop 4
+--------  ----------  ---------------  --------  --------  --------  --------
+       1     2.04759          1.00000    0.0733    0.0757    0.0773    0.0501
+       2     1.10560          1.36089    0.0863    0.0557    0.1366    0.3324
+       3     0.58375          1.87287    0.0879    0.0105    0.5957    0.5391
+       4     0.26305          2.78998    0.7525    0.8581    0.1904    0.0784
+
+                                   Moderation: centered AI w/ Emp & Wage interactions
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: Job_Loss_Pct                                            
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   5         0.00204      0.00041      3.28    0.2500
+Error                   2         0.00025      0.00012                    
+Corrected Total         7         0.00229                                 
+
+Root MSE           0.01115    R-Square            0.8913
+Dependent Mean       0.01245    Adj R-Sq            0.6196
+Coeff Var         89.52633
+
+                                      Parameter Estimates                                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|  Tolerance  Variance Inflation
+---------  --------  --------  --------------  --------  --------  ---------  ------------------
+Intercept         1   0.00745         0.00606      1.23    0.3438          .                   .
+cAI1000           1   0.00066         0.00043      1.52    0.2676    0.67951             1.47165
+cEmp              1   0.00000         0.00000      2.21    0.1578    0.31017             3.22402
+cWage             1   0.00001         0.00000      1.47    0.2787    0.24780             4.03544
+Intx_Emp          1  -0.00000         0.00000     -1.62    0.2466    0.42079             2.37651
+Intx_Wage         1  -0.00000         0.00000     -1.45    0.2832    0.11161             8.95948
+
+                                    Collinearity Diagnostics                                     
+
+  Number  Eigenvalue  Condition Index    Prop 1    Prop 2    Prop 3    Prop 4    Prop 5    Prop 6
+--------  ----------  ---------------  --------  --------  --------  --------  --------  --------
+       1     3.16499          1.00000    0.0081    0.0122    0.0182    0.0136    0.0267    0.0085
+       2     1.48549          1.45966    0.1198    0.0814    0.0015    0.0154    0.0004    0.0092
+       3     0.58430          2.32739    0.0804    0.0098    0.2224    0.1773    0.0011    0.0000
+       4     0.50715          2.49814    0.1108    0.0317    0.1136    0.0145    0.4580    0.0035
+       5     0.18823          4.10058    0.5776    0.8626    0.0203    0.0814    0.4014    0.0035
+       6     0.06984          6.73181    0.1033    0.0023    0.6239    0.6977    0.1124    0.9753
+
+                 Output Statistics                 
+
+     Obs  Dep Var Job_Loss_Pct  Predicted  Residual
+--------  --------------------  ---------  --------
+       1                0.0224     0.0263   -0.0039
+       2                0.0230     0.0164    0.0066
+       3               -0.0131    -0.0127   -0.0004
+       4               -0.0141    -0.0069   -0.0072
+       5                0.0089     0.0064    0.0025
+       6                0.0102     0.0096    0.0006
+       7                0.0305     0.0215    0.0090
+       8                0.0318     0.0389   -0.0071
+
+                                               Residuals: normality check
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  RESID  (Residual)
+
+                                                        Moments
+
+N                                  8    Sum Weights                        8
+Mean                        0.000000    Sum Observations            0.000000
+Std Deviation               0.005958    Variance                    0.000035
+Skewness                    0.209633    Kurtosis                   -1.112199
+Uncorrected SS              0.000248    Corrected SS                0.000248
+Coeff Variation                    .    Std Error Mean              0.002106
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.000000  Std Deviation  0.005958
+Median    0.000072  Variance       0.000035
+Mode             .  Range          0.016206
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      -0.007220
+1%          -0.007220
+5%          -0.007220
+10%         -0.007220
+25% Q1      -0.005494
+50% Median   0.000072
+75% Q3       0.004538
+90%          0.008986
+95%          0.008986
+99%          0.008986
+100% Max     0.008986
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+-0.007220         4  -0.000449         3
+-0.007101         8   0.000593         6
+-0.003886         1   0.002500         5
+-0.000449         3   0.006577         2
+ 0.000593         6   0.008986         7
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.943278942  0.643602505
+Kolmogorov-Smirnov  0.133349098  0.994479314
+Anderson-Darling    0.209104716      0.15
+Cramer-von Mises    0.026013952  0.992029569
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         0    Pr > |t|    1.0000
+                                    Sign           M         0    Pr >= |M|   1.0000
+                                    Signed Rank    S         0    Pr >= |S|   1.0000
+
+

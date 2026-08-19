@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T06:34:05Z",
+  "_captured_run_id": "r_8856ee4fdd7e487d8ee51ba52c73c18a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote naics_centered (16 rows, 8 columns).",
+    "NOTE: ODS OUTPUT: DIAGNOSTICS -> mm_diag",
+    "NOTE: PROC ROBUSTREG completed.",
+    "NOTE: PROC CONTENTS completed: 16 observations, 6 variables",
+    "NOTE: PROC PRINT completed: 16 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
